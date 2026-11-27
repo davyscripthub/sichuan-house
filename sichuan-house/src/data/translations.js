@@ -1,5 +1,7 @@
 export const translations = {
   en: {
+    customise:"Make it your own",customiseHint:"Tick anything you'd prefer to leave out:",without:"No",addToBag:"Add to bag",customiseDisclaimer:"Requests are sent with your WhatsApp order and are subject to kitchen confirmation.",ingredients:{vegetables:"Vegetables",chicken:"Chicken",beef:"Beef",dippingSauce:"Dipping sauce",noodles:"Noodles",peppers:"Peppers",peanuts:"Peanuts",sauce:"Sauce",rice:"Rice",broth:"Broth",sesame:"Sesame",mango:"Mango"},
+
     home:"Home",menu:"Menu",story:"Our story",location:"Location",contact:"Contact",order:"Order on WhatsApp",
     eyebrow:"SICHUAN FLAVOUR · CHINESE HALAL CUISINE",hero:"A taste of China,\nwith a Sichuan soul.",intro:"Bold flavours. Comforting favourites. Made for sharing.",
     explore:"Explore the menu",storyTitle:"More than a meal.",storyText:"Discover Chinese favourites and the distinctive character of Sichuan cooking. Prepared with care and a love for generous flavour.",
@@ -20,6 +22,8 @@ export const translations = {
     tags:{"Popular":"Popular","Sichuan style":"Sichuan style"}
   },
   ar: {
+    customise:"خصص طبقك",customiseHint:"ضع علامة على ما تفضل عدم إضافته:",without:"بدون",addToBag:"أضف إلى السلة",customiseDisclaimer:"سيتم إرسال طلبات التعديل مع طلب واتساب، وتبقى خاضعة لتأكيد المطبخ.",ingredients:{vegetables:"الخضروات",chicken:"الدجاج",beef:"اللحم",dippingSauce:"صلصة التغميس",noodles:"النودلز",peppers:"الفلفل",peanuts:"الفول السوداني",sauce:"الصلصة",rice:"الأرز",broth:"المرق",sesame:"السمسم",mango:"المانجو"},
+
     home:"الرئيسية",menu:"القائمة",story:"قصتنا",location:"الموقع",contact:"اتصل بنا",order:"اطلب عبر واتساب",
     eyebrow:"نكهات سيتشوان · مأكولات صينية حلال",hero:"مذاق الصين،\nبروح سيتشوان.",intro:"نكهات غنية وأطباق محبوبة للمشاركة.",
     explore:"اكتشف القائمة",storyTitle:"أكثر من مجرد وجبة.",storyText:"اكتشف الأطباق الصينية المحبوبة ونكهات مطبخ سيتشوان المميزة، محضّرة بعناية وشغف.",
@@ -40,6 +44,8 @@ export const translations = {
     tags:{"Popular":"الأكثر طلباً","Sichuan style":"على طريقة سيتشوان"}
   },
   zh: {
+    customise:"定制您的菜品",customiseHint:"勾选您不想要的食材：",without:"不要",addToBag:"加入购物袋",customiseDisclaimer:"您的备注会随 WhatsApp 订单发送，具体能否调整以厨房确认为准。",ingredients:{vegetables:"蔬菜",chicken:"鸡肉",beef:"牛肉",dippingSauce:"蘸酱",noodles:"面条",peppers:"甜椒",peanuts:"花生",sauce:"酱汁",rice:"米饭",broth:"汤底",sesame:"芝麻",mango:"芒果"},
+
     home:"首页",menu:"菜单",story:"关于我们",location:"位置",contact:"联系我们",order:"WhatsApp 点餐",
     eyebrow:"川味风情 · 清真中华美食",hero:"品味中国，\n感受川味灵魂。",intro:"浓郁风味，经典美食，适合分享。",
     explore:"浏览菜单",storyTitle:"不止是一顿饭。",storyText:"探索经典中华美食与川菜的独特风味。用心烹制，分享美味。",
