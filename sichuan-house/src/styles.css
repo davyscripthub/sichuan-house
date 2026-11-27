@@ -6,3 +6,26 @@
 .quick-add.added{background:#238653;transform:scale(1.04)}.add-link.added-link{color:#238653;font-weight:700}
 
 .brand-mark{object-fit:cover;border-radius:2px}.hero-stamp .stamp-logo{width:44px;height:44px;object-fit:cover;border-radius:6px;margin-bottom:5px}
+
+/* Dish cards: clearer typography and clickable photo details */
+.dish-image-clickable{cursor:pointer}
+.dish-image-clickable:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.image-details-hint{position:absolute;left:12px;bottom:12px;background:rgba(33,29,25,.82);color:#fff8ed;padding:7px 10px;font-size:11px;letter-spacing:.2px;opacity:0;transition:opacity .2s}
+.dish-image-clickable:hover .image-details-hint,.dish-image-clickable:focus-visible .image-details-hint{opacity:1}
+.dish-meta{font-size:11px;letter-spacing:.65px}
+.dish-title-row h3{font-size:19px}
+.dish-title-row>b{font-size:13px}
+.dish-card>p{font-size:13px;line-height:1.65;min-height:42px}
+.add-link{font-size:12px}
+.dish-tag{font-size:10px}
+.dish-modal-backdrop{position:fixed;inset:0;z-index:70;background:rgba(16,13,11,.72);display:flex;align-items:center;justify-content:center;padding:22px}
+.dish-modal{position:relative;background:var(--cream);width:min(760px,100%);max-height:min(90vh,850px);overflow:auto;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 24px 80px #0005}
+.dish-modal-photo{width:100%;height:100%;min-height:390px;object-fit:cover}
+.dish-modal-content{padding:42px 34px;display:flex;flex-direction:column;justify-content:center}
+.dish-modal-content h2{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,40px);font-weight:500;line-height:1.12;margin:15px 0}
+.dish-modal-content>p{font-size:15px;line-height:1.8;color:#746b60}
+.dish-modal-footer{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:22px 0}
+.dish-modal-footer strong{font-size:20px;color:var(--red)}
+.dish-modal-content>small{font-size:11px;line-height:1.6;color:#8b8176}
+.dish-modal-close{position:absolute;top:12px;right:12px;z-index:2;width:38px;height:38px;border:0;background:rgba(245,240,231,.94);color:var(--ink);display:grid;place-items:center}
+@media(max-width:700px){.dish-meta{font-size:10px;letter-spacing:.3px}.dish-title-row h3{font-size:16px}.dish-card>p{font-size:12px;line-height:1.6;min-height:48px}.add-link{font-size:11px}.dish-modal{grid-template-columns:1fr;max-width:440px}.dish-modal-photo{height:230px;min-height:0}.dish-modal-content{padding:25px 23px}.dish-modal-content>p{font-size:14px}.image-details-hint{opacity:1;font-size:10px}}
