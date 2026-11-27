@@ -22,8 +22,8 @@ export default function App(){
   const change=(id,delta)=>setCart(c=>{const next={...c};next[id]=(next[id]||0)+delta;if(next[id]<=0)delete next[id];return next;});
   const order=()=>{
     if(!items.length)return;
-    const lines=items.map(({dish,qty})=>`${qty} x ${dish.name} — ${money(dish.price*qty)}`).join('\n');
-    const msg=`Hello ${restaurant.name}! I'd like to place an order:\n\n${lines}\n\nTotal: ${money(total)}\n\nPlease confirm availability and delivery/takeaway details.`;
+    const lines=items.map(({dish,qty})=>`${qty} × ${lang==='zh'?dish.zh:lang==='ar'?dish.ar:dish.name} — ${money(dish.price*qty)}`).join('\n');
+    const msg=lang==='zh'?`您好！我想下单：\n\n${lines}\n\n总计：${money(total)}\n\n请确认菜品供应情况及配送/自取详情。`:lang==='ar'?`مرحباً! أود تقديم الطلب:\n\n${lines}\n\nالمجموع: ${money(total)}\n\nيرجى تأكيد توفر الأطباق وتفاصيل التوصيل أو الاستلام。`:`Hello ${restaurant.name}! I'd like to place an order:\n\n${lines}\n\nTotal: ${money(total)}\n\nPlease confirm availability and delivery/takeaway details.`;
     window.open(`https://wa.me/${restaurant.whatsapp}?text=${encodeURIComponent(msg)}`,'_blank','noopener,noreferrer');
   };
   const go=p=>{setPage(p);setMobileOpen(false);window.scrollTo({top:0,behavior:'smooth'});};
