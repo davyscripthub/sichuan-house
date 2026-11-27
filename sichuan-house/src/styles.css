@@ -45,10 +45,10 @@
 @media(max-width:700px){.dish-modal{grid-template-columns:1fr}.ingredient-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 
-/* SICHUAN HOUSE — custom chopstick cursor */
+/* SICHUAN HOUSE — converging chopstick cursor */
 @media (hover: hover) and (pointer: fine) {
   html, body, button, a, input, select, textarea, [role="button"] {
-    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cg transform='rotate(-35 18 18)' stroke-linecap='round'%3E%3Cpath d='M12 3 L12 31' stroke='%23211D19' stroke-width='2.6'/%3E%3Cpath d='M20 3 L20 31' stroke='%23B40203' stroke-width='2.6'/%3E%3Cpath d='M12 3 L12 7 M20 3 L20 7' stroke='%23C9A56B' stroke-width='3.2'/%3E%3C/g%3E%3C/svg%3E") 8 5, auto;
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cg fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 4 L18 31' stroke='%23211D19' stroke-width='2.8'/%3E%3Cpath d='M28 4 L18 31' stroke='%23B40203' stroke-width='2.8'/%3E%3Cpath d='M6.8 4.5 L9.2 3.6 M26.8 3.6 L29.2 4.5' stroke='%23C9A56B' stroke-width='2.4'/%3E%3C/g%3E%3C/svg%3E") 18 31, auto;
   }
   button:hover, a:hover, [role="button"]:hover {
     cursor: pointer;
