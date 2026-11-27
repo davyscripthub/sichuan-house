@@ -1,6 +1,6 @@
 export const translations = {
   en: {
-    customise:"Make it your own",customiseHint:"Tick anything you'd prefer to leave out:",without:"No",addToBag:"Add to bag",customiseDisclaimer:"Requests are sent with your WhatsApp order and are subject to kitchen confirmation.",ingredients:{vegetables:"Vegetables",chicken:"Chicken",beef:"Beef",dippingSauce:"Dipping sauce",noodles:"Noodles",peppers:"Peppers",peanuts:"Peanuts",sauce:"Sauce",rice:"Rice",broth:"Broth",sesame:"Sesame",mango:"Mango"},
+    customise:"Allergen check",customiseHint:"Select any potential allergen you need the kitchen to check:",without:"Avoid",addToBag:"Add to bag",customiseDisclaimer:"Potential allergens are based on common recipes and are not yet verified for this restaurant. This is a request, not an allergy-safety guarantee: allergens may be present in sauces, dough, broth or through cross-contact. If you have an allergy, contact the restaurant before ordering.",ingredients:{wheat:"Wheat / gluten",soy:"Soy",sesame:"Sesame",egg:"Egg",peanuts:"Peanuts",shellfish:"Shellfish (e.g. oyster sauce)",milk:"Milk / dairy"},
 
     home:"Home",menu:"Menu",story:"Our story",location:"Location",contact:"Contact",order:"Order on WhatsApp",
     eyebrow:"SICHUAN FLAVOUR · CHINESE HALAL CUISINE",hero:"A taste of China,\nwith a Sichuan soul.",intro:"Bold flavours. Comforting favourites. Made for sharing.",
@@ -22,7 +22,7 @@ export const translations = {
     tags:{"Popular":"Popular","Sichuan style":"Sichuan style"}
   },
   ar: {
-    customise:"خصص طبقك",customiseHint:"ضع علامة على ما تفضل عدم إضافته:",without:"بدون",addToBag:"أضف إلى السلة",customiseDisclaimer:"سيتم إرسال طلبات التعديل مع طلب واتساب، وتبقى خاضعة لتأكيد المطبخ.",ingredients:{vegetables:"الخضروات",chicken:"الدجاج",beef:"اللحم",dippingSauce:"صلصة التغميس",noodles:"النودلز",peppers:"الفلفل",peanuts:"الفول السوداني",sauce:"الصلصة",rice:"الأرز",broth:"المرق",sesame:"السمسم",mango:"المانجو"},
+    customise:"التحقق من مسببات الحساسية",customiseHint:"حدد أي مسبب حساسية محتمل تريد من المطبخ التحقق منه:",without:"تجنب",addToBag:"أضف إلى السلة",customiseDisclaimer:"مسببات الحساسية المحتملة مستندة إلى وصفات شائعة ولم يتم التحقق منها بعد لدى المطعم. هذا طلب وليس ضماناً لخلو الطبق من مسببات الحساسية؛ فقد تبقى في الصلصات أو العجين أو المرق أو بسبب التلامس المتبادل. إذا كنت تعاني من حساسية غذائية، تواصل مع المطعم قبل الطلب.",ingredients:{wheat:"القمح / الغلوتين",soy:"الصويا",sesame:"السمسم",egg:"البيض",peanuts:"الفول السوداني",shellfish:"المحار والقشريات (مثل صلصة المحار)",milk:"الحليب ومشتقاته"},
 
     home:"الرئيسية",menu:"القائمة",story:"قصتنا",location:"الموقع",contact:"اتصل بنا",order:"اطلب عبر واتساب",
     eyebrow:"نكهات سيتشوان · مأكولات صينية حلال",hero:"مذاق الصين،\nبروح سيتشوان.",intro:"نكهات غنية وأطباق محبوبة للمشاركة.",
@@ -44,7 +44,7 @@ export const translations = {
     tags:{"Popular":"الأكثر طلباً","Sichuan style":"على طريقة سيتشوان"}
   },
   zh: {
-    customise:"定制您的菜品",customiseHint:"勾选您不想要的食材：",without:"不要",addToBag:"加入购物袋",customiseDisclaimer:"您的备注会随 WhatsApp 订单发送，具体能否调整以厨房确认为准。",ingredients:{vegetables:"蔬菜",chicken:"鸡肉",beef:"牛肉",dippingSauce:"蘸酱",noodles:"面条",peppers:"甜椒",peanuts:"花生",sauce:"酱汁",rice:"米饭",broth:"汤底",sesame:"芝麻",mango:"芒果"},
+    customise:"过敏原确认",customiseHint:"请选择需要厨房核实的潜在过敏原：",without:"避免",addToBag:"加入购物袋",customiseDisclaimer:"潜在过敏原根据常见食谱整理，尚未由本餐厅核实。这只是备注，并不保证菜品不含过敏原；酱汁、面团、汤底或交叉接触仍可能含有相关成分。如有食物过敏，请在下单前联系餐厅。",ingredients:{wheat:"小麦 / 麸质",soy:"大豆",sesame:"芝麻",egg:"鸡蛋",peanuts:"花生",shellfish:"贝类（例如蚝油）",milk:"牛奶 / 乳制品"},
 
     home:"首页",menu:"菜单",story:"关于我们",location:"位置",contact:"联系我们",order:"WhatsApp 点餐",
     eyebrow:"川味风情 · 清真中华美食",hero:"品味中国，\n感受川味灵魂。",intro:"浓郁风味，经典美食，适合分享。",
