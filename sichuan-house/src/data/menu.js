@@ -3,7 +3,7 @@ export const categories = ["All", "Starters", "Noodles", "Rice", "Main Courses",
 
 export const dishes = [
   {id:1,category:"Starters",name:"Vegetable Spring Rolls",zh:"素春卷",description:"Crispy rolls with a savoury vegetable filling.",price:25,image:"https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85",tag:"Popular"},
-  {id:2,category:"Starters",name:"Chicken Dumplings",zh:"鸡肉饺子",description:"Chinese-style dumplings served with dipping sauce.",price:35,image:"https://images.unsplash.com/photo-1563246120-7f7eec7b2e3a?auto=format&fit=crop&w=900&q=85"},
+  {id:2,category:"Starters",name:"Chicken Dumplings",zh:"鸡肉饺子",description:"Chinese-style dumplings served with dipping sauce.",price:35,image:"https://images.deliveryhero.io/image/talabat/MenuItems/chicken_dumpling_637882865033082318.jpg",},
   {id:3,category:"Noodles",name:"Sichuan Beef Noodles",zh:"四川牛肉面",description:"Noodles in a bold Sichuan-inspired broth with beef.",price:55,image:"https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=85",tag:"Sichuan style"},
   {id:4,category:"Noodles",name:"Chicken Chow Mein",zh:"鸡肉炒面",description:"Wok-fried noodles with chicken and vegetables.",price:45,image:"https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=85"},
   {id:5,category:"Rice",name:"Chicken Fried Rice",zh:"鸡肉炒饭",description:"Wok-fried rice with chicken and vegetables.",price:40,image:"https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=85"},
